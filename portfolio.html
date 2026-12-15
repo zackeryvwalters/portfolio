@@ -1,0 +1,1468 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zackery Vi Walters | Strategic Communications &amp; Experiential Brand Portfolio</title>
+  <script src="https://cdn.tailwindcss.com/"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sand: '#F6F3EC',
+            sandDark: '#EBE5D8',
+            clay: '#C87D55',
+            clayDeep: '#A8613C',
+            sage: '#6F7D65',
+            espresso: '#232220',
+            twilight: '#181B24',
+            twilightSoft: '#222634',
+            celestial: '#C9A96E',
+            sunrise: '#E89F65',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #F6F3EC;
+      color: #232220;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Twinkling 4-point starbursts */
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.95; transform: scale(1); }
+      50% { opacity: 0.25; transform: scale(0.75); }
+    }
+    .star-twinkle-1 { animation: twinkle 3.6s ease-in-out infinite; transform-origin: center; }
+    .star-twinkle-2 { animation: twinkle 4.8s ease-in-out 1.2s infinite; transform-origin: center; }
+    .star-twinkle-3 { animation: twinkle 5.4s ease-in-out 2.3s infinite; transform-origin: center; }
+
+    /* Shooting stars in Midnight Twilight bands */
+    @keyframes shootingStar {
+      0% {
+        transform: translate3d(0, 0, 0) rotate(-28deg) scaleX(0.2);
+        opacity: 0;
+      }
+      8% {
+        opacity: 1;
+        transform: translate3d(-40px, 22px, 0) rotate(-28deg) scaleX(1);
+      }
+      24% {
+        opacity: 0;
+        transform: translate3d(-340px, 185px, 0) rotate(-28deg) scaleX(0.6);
+      }
+      100% {
+        opacity: 0;
+        transform: translate3d(-340px, 185px, 0) rotate(-28deg) scaleX(0.2);
+      }
+    }
+    .shooting-star {
+      position: absolute;
+      width: 120px;
+      height: 1.5px;
+      background: linear-gradient(90deg, #FFFFFF 0%, #C9A96E 45%, transparent 100%);
+      border-radius: 9999px;
+      pointer-events: none;
+      opacity: 0;
+      animation: shootingStar 9.5s ease-out infinite;
+    }
+    .shooting-star-delayed {
+      animation-delay: 4.7s;
+    }
+
+    /* Space probes drifting quietly */
+    @keyframes probeDrift {
+      0%, 100% { transform: translate3d(0, 0, 0) rotate(-4deg); }
+      50% { transform: translate3d(14px, -9px, 0) rotate(3deg); }
+    }
+    .probe-drift {
+      animation: probeDrift 11s ease-in-out infinite;
+    }
+
+    /* Glowing crescent moon */
+    .moon-glow {
+      filter: drop-shadow(0 0 8px rgba(201, 169, 110, 0.75));
+    }
+
+    /* Editorial underline */
+    .editorial-rule {
+      background: linear-gradient(90deg, #C87D55 0%, #C9A96E 50%, #6F7D65 100%);
+      height: 2px;
+    }
+
+    /* Print styling for Resume Modal */
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #printable-resume-sheet, #printable-resume-sheet * {
+        visibility: visible;
+      }
+      #printable-resume-sheet {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: #FFFFFF !important;
+        color: #181B24 !important;
+        padding: 0.4in !important;
+        box-shadow: none !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-clay selection:text-white">
+
+  <!-- ==================== STICKY NIGHT-SKY NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 bg-twilight/95 backdrop-blur-md border-b border-celestial/40 shadow-lg">
+    <!-- Subtle Starfield Layer inside Header -->
+    <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-80" viewBox="0 0 1440 76" preserveAspectRatio="none" aria-hidden="true">
+      <path class="star-twinkle-1" fill="#C9A96E" d="M120 16 L122 21 L127 23 L122 25 L120 30 L118 25 L113 23 L118 21 Z"></path>
+      <path class="star-twinkle-2" fill="#F6F3EC" d="M310 52 L311.5 55.5 L315 57 L311.5 58.5 L310 62 L308.5 58.5 L305 57 L308.5 55.5 Z"></path>
+      <path class="star-twinkle-3" fill="#E89F65" d="M540 14 L541.5 17.5 L545 19 L541.5 20.5 L540 24 L538.5 20.5 L535 19 L538.5 17.5 Z"></path>
+      <path class="star-twinkle-2" fill="#C9A96E" d="M920 18 L922 23 L927 25 L922 27 L920 32 L918 27 L913 25 L918 23 Z"></path>
+      <path class="star-twinkle-1" fill="#F6F3EC" d="M1160 50 L1161.5 53.5 L1165 55 L1161.5 56.5 L1160 60 L1158.5 56.5 L1155 55 L1158.5 53.5 Z"></path>
+      <path class="star-twinkle-3" fill="#C9A96E" d="M1340 16 L1342 21 L1347 23 L1342 25 L1340 30 L1338 25 L1333 23 L1338 21 Z"></path>
+    </svg>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex flex-col items-center justify-center gap-2.5">
+      <!-- Unstacked Single-Line Brand Name + Glowing Crescent Moon -->
+      <a href="#top" class="inline-flex items-center gap-2.5 group focus:outline-none">
+        <span class="font-serif text-2xl sm:text-3xl font-semibold tracking-wide text-sand whitespace-nowrap">
+          Zackery <span class="italic text-sunrise font-bold">Vi</span> Walters
+        </span>
+        <!-- Glowing Golden Crescent Moon immediately to the right -->
+        <svg class="w-5 h-5 text-celestial moon-glow transition-transform duration-300 group-hover:rotate-12 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M14.8 3.2a8.8 8.8 0 1 0 6 15.2 7.2 7.2 0 1 1-6-15.2z"></path>
+        </svg>
+      </a>
+
+      <!-- Centered Succinct 1-Word Navigation Links -->
+      <nav aria-label="Primary Navigation" class="flex flex-wrap items-center justify-center gap-x-5 sm:gap-x-8 gap-y-1 text-xs sm:text-sm font-medium tracking-wider uppercase text-sand/85">
+        <a href="#philosophy" class="hover:text-sunrise transition-colors py-0.5">Philosophy</a>
+        <a href="#ambassadorship" class="hover:text-sunrise transition-colors py-0.5">Ambassadorship</a>
+        <a href="#work" class="hover:text-sunrise transition-colors py-0.5">Work</a>
+        <a href="#endorsements" class="hover:text-sunrise transition-colors py-0.5">Endorsements</a>
+        <a href="#resume" class="hover:text-sunrise transition-colors py-0.5">Resume</a>
+        <a href="#contact" class="hover:text-sunrise transition-colors py-0.5">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION (MIDNIGHT TWILIGHT SKY BAND) ==================== -->
+  <section id="top" class="relative bg-twilight text-sand overflow-hidden border-b border-celestial/30">
+    <!-- Shooting Stars -->
+    <div class="shooting-star" style="top: 16%; right: 12%;"></div>
+    <div class="shooting-star shooting-star-delayed" style="top: 38%; right: 28%;"></div>
+
+    <!-- Ambient Starfield & Minimalist Space Probe -->
+    <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-65" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <!-- Twinkling 4-point stars -->
+      <path class="star-twinkle-1" fill="#C9A96E" d="M180 95 L183 103 L191 106 L183 109 L180 117 L177 109 L169 106 L177 103 Z"></path>
+      <path class="star-twinkle-2" fill="#F6F3EC" d="M420 65 L422 70 L427 72 L422 74 L420 79 L418 74 L413 72 L418 70 Z"></path>
+      <path class="star-twinkle-3" fill="#E89F65" d="M740 88 L742.5 94 L748.5 96.5 L742.5 99 L740 105 L737.5 99 L731.5 96.5 L737.5 94 Z"></path>
+      <path class="star-twinkle-1" fill="#F6F3EC" d="M1260 115 L1263 123 L1271 126 L1263 129 L1260 137 L1257 129 L1249 126 L1257 123 Z"></path>
+      <path class="star-twinkle-2" fill="#C9A96E" d="M95 440 L97.5 446 L103.5 448.5 L97.5 451 L95 457 L92.5 451 L86.5 448.5 L92.5 446 Z"></path>
+      <path class="star-twinkle-3" fill="#C9A96E" d="M1330 470 L1332.5 476 L1338.5 478.5 L1332.5 481 L1330 487 L1327.5 481 L1321.5 478.5 L1327.5 476 Z"></path>
+
+      <!-- Subtle Orbital Arc -->
+      <path d="M -80 540 Q 720 390 1520 530" fill="none" stroke="#C9A96E" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="4 6"></path>
+
+      <!-- Minimalist Golden Line-Art Voyager Space Probe -->
+      <g class="probe-drift" transform="translate(1140, 68)" stroke="#C9A96E" stroke-width="1.2" fill="none" opacity="0.72">
+        <!-- Parabolic Dish -->
+        <path d="M 18 14 Q 30 4 42 14"></path>
+        <ellipse cx="30" cy="14" rx="12" ry="3.5"></ellipse>
+        <!-- Central Bus -->
+        <polygon points="24,18 36,18 34,27 26,27"></polygon>
+        <!-- Magnetometer Boom -->
+        <line x1="36" y1="21" x2="64" y2="12"></line>
+        <circle cx="65" cy="11.5" r="1.5" fill="#E89F65"></circle>
+        <!-- RTG Boom -->
+        <line x1="24" y1="23" x2="4" y2="33"></line>
+        <!-- Science Scan Boom -->
+        <line x1="30" y1="27" x2="33" y2="43"></line>
+        <rect x="30" y="43" width="6" height="4" rx="0.8"></rect>
+      </g>
+    </svg>
+
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <!-- Left: Positioning Statement & Credentials -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-twilightSoft border border-celestial/40 text-celestial text-xs font-medium tracking-wider uppercase">
+          <span class="w-2 h-2 rounded-full bg-sunrise animate-pulse"></span>
+          Grand Valley State University • Advertising &amp; Public Relations
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.1] text-sand">
+          Strategic Communications, <span class="italic text-sunrise">Brand Reputation</span> &amp; Experiential Storytelling.
+        </h1>
+
+        <p class="text-base sm:text-lg text-sand/85 leading-relaxed max-w-2xl">
+          Bridging empirical research, radical transparency, and human-centered live brand experiences. Based in West Michigan and driven by community-first storytelling, I translate primary data and human empathy into brand moments people genuinely remember.
+        </p>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-wrap items-center gap-3.5 pt-2">
+          <a href="#work" class="px-6 py-3 rounded-full bg-clay hover:bg-clayDeep text-white text-sm font-semibold tracking-wide transition-all shadow-md hover:shadow-lg">
+            Explore Curated Work
+          </a>
+          <button type="button" onclick="openLetterModal('resume')" class="px-6 py-3 rounded-full bg-twilightSoft hover:bg-white/10 text-sand border border-celestial/50 text-sm font-semibold tracking-wide transition-all">
+            View &amp; Print Resume
+          </button>
+          <a href="#contact" class="px-5 py-3 text-sm font-medium text-celestial hover:text-sunrise underline underline-offset-4 transition-colors">
+            Connect Directly →
+          </a>
+        </div>
+
+        <!-- Quick Credibility Metrics -->
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-celestial/20 max-w-lg">
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-sunrise">3.819</p>
+            <p class="text-xs text-sand/70 uppercase tracking-wider mt-0.5">Ad/PR Major GPA</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-celestial">5</p>
+            <p class="text-xs text-sand/70 uppercase tracking-wider mt-0.5">Strategic Artifacts</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl sm:text-3xl font-bold text-sunrise">24/7</p>
+            <p class="text-xs text-sand/70 uppercase tracking-wider mt-0.5">Brand Accountability</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Interactive 7-Second Visual Identity & Headshot Carousel -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-3xl bg-twilightSoft border border-celestial/40 p-4 sm:p-5 shadow-2xl">
+          <!-- Slide Display Frame -->
+          <div class="relative aspect-[4/4.3] rounded-2xl overflow-hidden bg-twilight border border-celestial/25">
+            <div id="hero-carousel-container" class="w-full h-full">
+              <!-- Populated dynamically by JS -->
+            </div>
+
+            <!-- Prev / Next Controls -->
+            <button type="button" onclick="prevHeroSlide()" aria-label="Previous visual slide" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-twilight/80 hover:bg-clay text-sand border border-celestial/40 flex items-center justify-center transition-colors">
+              ←
+            </button>
+            <button type="button" onclick="nextHeroSlide()" aria-label="Next visual slide" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-twilight/80 hover:bg-clay text-sand border border-celestial/40 flex items-center justify-center transition-colors">
+              →
+            </button>
+
+            <!-- Slide Counter Pill -->
+            <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-twilight/80 border border-celestial/30 text-[11px] font-medium text-celestial">
+              <span id="hero-slide-index">1</span> / 5
+            </div>
+          </div>
+
+          <!-- Caption & Progress Indicators -->
+          <div class="mt-4 flex items-center justify-between gap-3">
+            <div>
+              <p id="hero-slide-title" class="font-serif text-lg font-semibold text-sand">Zackery Vi Walters — Strategic Communicator</p>
+              <p id="hero-slide-sub" class="text-xs text-sand/70">GVSU Advertising &amp; Public Relations • Class of 2027</p>
+            </div>
+            <div id="hero-carousel-dots" class="flex items-center gap-1.5 shrink-0" role="tablist" aria-label="Carousel slide indicators">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECRET CONSTELLATION DIVIDER #1 (EASTER EGG) ==================== -->
+  <div class="max-w-4xl mx-auto px-4 pt-10 pb-2 flex justify-center" aria-hidden="true">
+    <svg class="w-72 h-14 overflow-visible" viewBox="0 0 320 60">
+      <line x1="10" y1="30" x2="90" y2="30" stroke="#C87D55" stroke-opacity="0.35" stroke-width="1"></line>
+      <line x1="230" y1="30" x2="310" y2="30" stroke="#C87D55" stroke-opacity="0.35" stroke-width="1"></line>
+      <!-- Constellation Lines (No Text Labels) -->
+      <polyline points="105,18 122,26 138,22 154,32 168,42 186,46 204,40 212,28 202,22" fill="none" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></polyline>
+      <!-- Anchored 4-Point Starbursts -->
+      <path class="star-twinkle-1" fill="#C87D55" d="M105 13 L106.5 16.5 L110 18 L106.5 19.5 L105 23 L103.5 19.5 L100 18 L103.5 16.5 Z"></path>
+      <path class="star-twinkle-2" fill="#C9A96E" d="M122 22 L123.2 24.8 L126 26 L123.2 27.2 L122 30 L120.8 27.2 L118 26 L120.8 24.8 Z"></path>
+      <path class="star-twinkle-3" fill="#C87D55" d="M138 17 L139.5 20.5 L143 22 L139.5 23.5 L138 27 L136.5 23.5 L133 22 L136.5 20.5 Z"></path>
+      <path class="star-twinkle-1" fill="#6F7D65" d="M154 27 L155.5 30.5 L159 32 L155.5 33.5 L154 37 L152.5 33.5 L150 32 L152.5 30.5 Z"></path>
+      <path class="star-twinkle-2" fill="#C9A96E" d="M186 41 L187.5 44.5 L191 46 L187.5 47.5 L186 51 L184.5 47.5 L181 46 L184.5 44.5 Z"></path>
+      <path class="star-twinkle-3" fill="#C87D55" d="M212 23 L213.5 26.5 L217 28 L213.5 29.5 L212 33 L210.5 29.5 L207 28 L210.5 26.5 Z"></path>
+    </svg>
+  </div>
+
+  <!-- ==================== SECTION 01 • CORE PHILOSOPHY & ABOUT ==================== -->
+  <section id="philosophy" class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-clay">Section 01 • Core Philosophy &amp; About</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1">Out of the Box, Grounded in Human Connection</h2>
+      </div>
+      <div class="editorial-rule w-28 rounded-full"></div>
+    </div>
+
+    <!-- Signature Quote Callout -->
+    <blockquote class="rounded-2xl bg-sandDark/80 border-l-4 border-clay p-6 sm:p-8 mb-8 shadow-sm">
+      <p class="font-serif italic text-2xl sm:text-3xl text-espresso leading-snug">
+        “Why try to fit in a box when all the good things in life come from taking it out of the box.”
+      </p>
+      <footer class="mt-3 text-xs font-semibold uppercase tracking-wider text-clayDeep">
+        — Personal Philosophy &amp; Creative Approach
+      </footer>
+    </blockquote>
+
+    <!-- Authentic About Statement -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-8 bg-white/80 rounded-3xl border border-espresso/10 p-6 sm:p-8 shadow-sm space-y-4 text-espresso/90 leading-relaxed text-[15.5px]">
+        <p>
+          I did not begin college as an Advertising and Public Relations major. Originally studying social studies secondary education, I realized that inspiring and educating people does not have to stay bound inside a classroom—it can happen anywhere brands and communities meet. Shaped by a project-based learning background in elementary and middle school, I discovered an early passion for public speaking, creative brainstorming, and treating people as whole human beings rather than passersby. I genuinely love the brainstorming process—good and bad ideas alike—because breakthroughs never happen without room to experiment.
+        </p>
+        <p>
+          Now a senior at Grand Valley State University (3.625 overall GPA, 3.819 major GPA), I bring research-backed strategic thinking, adaptability, and radical transparency to every project. My core philosophy is simple: stay horizontally linear with everyone you meet, listen actively to feedback so you never stop growing, and remember you do not need a formal title to lead. After graduation, I aim to build meaningful, community-driven brand experiences in experiential marketing, ideally in the beauty and skincare space—I am inspired by transparent, empirical brands like The Ordinary alongside Lululemon and Red Bull—and I would love to reside near the East Coast mountains.
+        </p>
+      </div>
+
+      <!-- Quick Values & Interests Sidebar -->
+      <aside class="lg:col-span-4 space-y-4">
+        <div class="rounded-2xl bg-white/80 border border-espresso/10 p-5 shadow-sm">
+          <h3 class="font-serif text-xl font-semibold text-espresso mb-3">Guiding Principles</h3>
+          <ul class="space-y-2.5 text-sm text-espresso/85">
+            <li class="flex items-start gap-2.5">
+              <span class="text-clay font-bold mt-0.5">✦</span>
+              <span><strong>Horizontally Linear:</strong> Every voice in the room holds equal value and insight.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sage font-bold mt-0.5">✦</span>
+              <span><strong>Feedback-Driven Growth:</strong> Continuous critique fuels sharper creative strategy.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-clay font-bold mt-0.5">✦</span>
+              <span><strong>Radical Transparency:</strong> Empirical truth and honest storytelling earn lasting trust.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="rounded-2xl bg-sage/15 border border-sage/30 p-5">
+          <h3 class="font-serif text-lg font-semibold text-espresso mb-1.5">Beyond the Desk</h3>
+          <p class="text-xs text-espresso/80 leading-relaxed">
+            Stargazing &amp; astronomy, journaling, discovering eclectic music, exploring random deep-dive topics, and collegiate dance.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 02 • LIVE BRAND AMBASSADORSHIP & COLLEGIATE ATHLETICS ==================== -->
+  <section id="ambassadorship" class="bg-sandDark/65 border-y border-espresso/10 py-14 sm:py-16">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-sage">Section 02 • Live Brand Ambassadorship &amp; Athletics</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1">Presence, Accountability &amp; Active Brand Ambassadorship</h2>
+        </div>
+        <div class="editorial-rule w-28 rounded-full"></div>
+      </div>
+
+      <p class="text-base text-espresso/85 leading-relaxed max-w-3xl mb-8">
+        Before stepping into agency and client rooms, I learned brand stewardship on the floor as a student-athlete on the <strong>Grand Valley State University Laker Dance Team</strong> competing at a national level and performing at all home football and basketball games—and volunteering at community events with teammates. Those high-visibility roles taught me how physical space, body language, and genuine presence shape brand perception in real time.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+        <!-- Pillar 1 -->
+        <article class="rounded-2xl bg-white/90 border border-espresso/10 p-6 shadow-sm hover:border-clay/50 transition-colors">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-9 h-9 rounded-xl bg-clay/15 text-clay flex items-center justify-center font-serif text-lg font-bold">01</span>
+            <h3 class="font-serif text-xl font-semibold text-espresso">24/7 Brand Accountability</h3>
+          </div>
+          <p class="text-sm text-espresso/85 leading-relaxed">
+            Representing a collegiate athletics program taught me that brand ambassadorship never clocks out. What started as a conscious discipline became second nature—carrying over into how I own my actions, uphold integrity under scrutiny, and represent organizations authentically every single day.
+          </p>
+        </article>
+
+        <!-- Pillar 2 -->
+        <article class="rounded-2xl bg-white/90 border border-espresso/10 p-6 shadow-sm hover:border-clay/50 transition-colors">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-9 h-9 rounded-xl bg-sage/20 text-sage flex items-center justify-center font-serif text-lg font-bold">02</span>
+            <h3 class="font-serif text-xl font-semibold text-espresso">High-Pressure Live Problem-Solving</h3>
+          </div>
+          <p class="text-sm text-espresso/85 leading-relaxed">
+            Live environments energize me. Whether performing under national competition lights or fielding unscripted questions at a packed community activation, being put on the spot sharpens my creative instincts and lets me adapt messaging cleanly in real time.
+          </p>
+        </article>
+
+        <!-- Pillar 3 -->
+        <article class="rounded-2xl bg-white/90 border border-espresso/10 p-6 shadow-sm hover:border-clay/50 transition-colors">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-9 h-9 rounded-xl bg-clay/15 text-clay flex items-center justify-center font-serif text-lg font-bold">03</span>
+            <h3 class="font-serif text-xl font-semibold text-espresso">Spatial Precision &amp; “Downlow” Activations</h3>
+          </div>
+          <p class="text-sm text-espresso/85 leading-relaxed">
+            Training in dance down to exact finger spacing sharpened my eye for micro-details and spatial flow. I apply that same precision to guest movement in live brand activations—favoring intimate, unannounced community pop-ups over loud, transactional hype to build organic credibility.
+          </p>
+        </article>
+      </div>
+
+      <!-- Featured Brand Ambassadorship & Public Relations Video Spotlight -->
+      <div class="rounded-3xl bg-white/95 border border-espresso/12 p-5 sm:p-7 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-6 items-center mb-6">
+        <div class="lg:col-span-7">
+          <div class="relative w-full aspect-video rounded-2xl overflow-hidden border border-espresso/15 bg-twilight shadow-inner">
+            <iframe id="brand-ambassador-yt" class="w-full h-full" src="https://www.youtube.com/embed/x1pSf-nv93k?enablejsapi=1&amp;mute=1&amp;playsinline=1&amp;rel=0" title="Zackery Vi Walters — GVSU Brand Ambassadorship &amp; Public Relations Feature" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="">
+            </iframe>
+          </div>
+        </div>
+        <div class="lg:col-span-5 space-y-3">
+          <span class="inline-block px-3 py-1 rounded-full bg-sage/15 text-sage text-[11px] font-bold uppercase tracking-wider">
+            Brand Ambassadorship in Action
+          </span>
+          <h3 class="font-serif text-2xl font-semibold text-espresso leading-snug">
+            Representing Grand Valley State University On Camera &amp; In the Community
+          </h3>
+          <p class="text-sm text-espresso/80 leading-relaxed">
+            Featured speaker representing the GVSU Laker Dance Team—bridging athletic discipline, campus pride, and approachable public relations to connect prospective students, families, and alumni with the university community.
+          </p>
+          <a href="https://youtu.be/x1pSf-nv93k?si=FWgJQlt-uS54cDad" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-clayDeep hover:text-clay underline underline-offset-4 pt-1">
+            Watch on YouTube ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- 2026 GVSU Enrichment Dinner Live Event Spotlight Card -->
+      <div class="rounded-3xl bg-white/95 border border-espresso/12 overflow-hidden shadow-sm grid grid-cols-1 sm:grid-cols-12 items-stretch">
+        <div class="sm:col-span-5 min-h-[230px] bg-sandDark relative overflow-hidden">
+          <img
+            src="images/enrichment-dinner.jpg"
+            alt="Zackery Vi Walters and teammates representing the GVSU Laker Dance Team at the 2026 GVSU Enrichment Dinner"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            class="w-full h-full object-cover object-top"
+          />
+          <div style="display: none;" class="w-full h-full p-6 flex-col justify-between bg-gradient-to-br from-twilight via-twilightSoft to-[#12151D] text-sand">
+            <span class="px-3 py-1 rounded-full bg-celestial/15 border border-celestial/35 text-[10px] font-bold uppercase tracking-wider text-celestial w-fit">
+              GVSU Laker Dance Team
+            </span>
+            <div>
+              <p class="font-serif text-xl font-semibold text-sand">2026 GVSU Enrichment Dinner</p>
+              <p class="text-xs text-sand/75 mt-1">DeVos Place &bull; Grand Rapids, Michigan</p>
+            </div>
+            <span class="text-[10px] text-celestial/80 font-mono">Photo Slot: images/enrichment-dinner.jpg</span>
+          </div>
+        </div>
+        <div class="sm:col-span-7 p-6 sm:p-8 flex flex-col justify-center space-y-2.5">
+          <span class="inline-block px-3 py-1 rounded-full bg-clay/15 text-clayDeep text-[11px] font-bold uppercase tracking-wider w-fit">
+            Live Donor &amp; Community Representation
+          </span>
+          <h3 class="font-serif text-2xl font-semibold text-espresso leading-snug">
+            2026 GVSU Enrichment Dinner — DeVos Place
+          </h3>
+          <p class="text-sm text-espresso/80 leading-relaxed">
+            Representing the GVSU Laker Dance Team alongside teammates at the university&rsquo;s annual donor and community celebration—building genuine, face-to-face relationships with alumni, patrons, and civic leaders in a formal hospitality setting.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECRET CONSTELLATION DIVIDER #2 (EASTER EGG) ==================== -->
+  <div class="max-w-4xl mx-auto px-4 pt-10 pb-2 flex justify-center" aria-hidden="true">
+    <svg class="w-72 h-14 overflow-visible" viewBox="0 0 320 60">
+      <line x1="10" y1="30" x2="88" y2="30" stroke="#6F7D65" stroke-opacity="0.35" stroke-width="1"></line>
+      <line x1="232" y1="30" x2="310" y2="30" stroke="#6F7D65" stroke-opacity="0.35" stroke-width="1"></line>
+      <!-- Waxing Crescent Moon + Constellation (No Text Labels) -->
+      <path fill="#C9A96E" d="M 102 20 A 10 10 0 1 0 112 36 A 8 8 0 1 1 102 20 Z"></path>
+      <polyline points="126,18 144,26 160,22 176,32 190,42 208,46 220,34" fill="none" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></polyline>
+      <path class="star-twinkle-2" fill="#C87D55" d="M126 13 L127.5 16.5 L131 18 L127.5 19.5 L126 23 L124.5 19.5 L121 18 L124.5 16.5 Z"></path>
+      <path class="star-twinkle-1" fill="#C9A96E" d="M160 17 L161.5 20.5 L165 22 L161.5 23.5 L160 27 L158.5 23.5 L155 22 L158.5 20.5 Z"></path>
+      <path class="star-twinkle-3" fill="#6F7D65" d="M190 37 L191.5 40.5 L195 42 L191.5 43.5 L190 47 L188.5 43.5 L185 42 L188.5 40.5 Z"></path>
+      <path class="star-twinkle-1" fill="#C87D55" d="M220 29 L221.5 32.5 L225 34 L221.5 35.5 L220 39 L218.5 35.5 L215 34 L218.5 32.5 Z"></path>
+    </svg>
+  </div>
+
+  <!-- ==================== SECTION 03 • SELECTED WORK & CURATED ARTIFACTS (5 ARTIFACTS) ==================== -->
+  <section id="work" class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-clay">Section 03 • Curated Portfolio Artifacts</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1">Selected Work &amp; Strategic Annotations</h2>
+      </div>
+      <div class="editorial-rule w-28 rounded-full"></div>
+    </div>
+
+    <p class="text-sm sm:text-base text-espresso/80 leading-relaxed max-w-3xl mb-6">
+      Explore five curated deliverables spanning client research, corporate communication audits, agency campaigns, visual identity direction, and industry commentary. Expand any project card to read its full contextual annotation and preview the underlying work.
+    </p>
+
+    <!-- Category Filter Pills -->
+    <div class="flex flex-wrap items-center gap-2 mb-8" role="group" aria-label="Filter portfolio artifacts">
+      <button type="button" onclick="filterArtifacts('all')" data-filter="all" class="artifact-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-twilight text-sand border border-twilight transition-colors">
+        All Artifacts (5)
+      </button>
+      <button type="button" onclick="filterArtifacts('research')" data-filter="research" class="artifact-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-espresso/80 border border-espresso/15 hover:border-clay transition-colors">
+        Client Campaigns &amp; Audits
+      </button>
+      <button type="button" onclick="filterArtifacts('agency')" data-filter="agency" class="artifact-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-espresso/80 border border-espresso/15 hover:border-clay transition-colors">
+        Agency Experience
+      </button>
+      <button type="button" onclick="filterArtifacts('creative')" data-filter="creative" class="artifact-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-espresso/80 border border-espresso/15 hover:border-clay transition-colors">
+        Design &amp; Commentary
+      </button>
+    </div>
+
+    <!-- Artifacts Grid -->
+    <div id="artifacts-grid" class="space-y-8">
+      <!-- Rendered dynamically from structured JS array -->
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 04 • WORDS FROM CLIENTS & LEADERS (NIGHT-SKY BAND) ==================== -->
+  <section id="endorsements" class="relative bg-twilight text-sand py-16 sm:py-20 overflow-hidden border-y border-celestial/35">
+    <!-- Shooting Star -->
+    <div class="shooting-star" style="top: 18%; right: 15%;"></div>
+
+    <!-- Starfield & Orbital Satellite -->
+    <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-65" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path class="star-twinkle-1" fill="#C9A96E" d="M140 80 L142.5 86 L148.5 88.5 L142.5 91 L140 97 L137.5 91 L131.5 88.5 L137.5 86 Z"></path>
+      <path class="star-twinkle-2" fill="#F6F3EC" d="M620 45 L622 50 L627 52 L622 54 L620 59 L618 54 L613 52 L618 50 Z"></path>
+      <path class="star-twinkle-3" fill="#E89F65" d="M1280 95 L1282.5 101 L1288.5 103.5 L1282.5 106 L1280 112 L1277.5 106 L1271.5 103.5 L1277.5 101 Z"></path>
+      <path class="star-twinkle-2" fill="#C9A96E" d="M220 510 L222.5 515 L227 517 L222.5 519 L220 524 L218.5 519 L213 517 L218 515 Z"></path>
+      <path class="star-twinkle-1" fill="#F6F3EC" d="M1190 500 L1192.5 506 L1198.5 508.5 L1192.5 511 L1190 517 L1187.5 511 L1181.5 508.5 L1187.5 506 Z"></path>
+
+      <!-- Minimalist Orbital Satellite Line-Art -->
+      <g class="probe-drift" transform="translate(130, 420)" stroke="#C9A96E" stroke-width="1.1" fill="none" opacity="0.6">
+        <rect x="20" y="14" width="12" height="14" rx="1.5"></rect>
+        <!-- Solar Wings -->
+        <rect x="0" y="16" width="17" height="10"></rect>
+        <line x1="8.5" y1="16" x2="8.5" y2="26"></line>
+        <rect x="35" y="16" width="17" height="10"></rect>
+        <line x1="43.5" y1="16" x2="43.5" y2="26"></line>
+        <!-- Antenna -->
+        <line x1="26" y1="14" x2="26" y2="5"></line>
+        <circle cx="26" cy="4" r="1.5" fill="#E89F65"></circle>
+      </g>
+    </svg>
+
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-celestial">Section 04 • Endorsements &amp; Letters</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-sand mt-1">Words From Clients, Supervisors &amp; Mentors</h2>
+        </div>
+        <div class="h-0.5 w-28 bg-gradient-to-r from-celestial to-sunrise rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Endorsement 1: Vince Boileau (Letter of Recommendation + Button) -->
+        <article class="rounded-2xl bg-twilightSoft/90 border border-celestial/35 p-6 flex flex-col justify-between shadow-lg">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <p class="text-celestial font-serif text-4xl leading-none">“</p>
+              <span class="px-2.5 py-0.5 rounded-full bg-celestial/15 border border-celestial/30 text-[10px] font-semibold uppercase tracking-wider text-celestial">Letter of Recommendation</span>
+            </div>
+            <p class="text-sm text-sand/90 leading-relaxed">
+              Zack is one of the strongest interns we have had in the history of our program. He brings real curiosity to his work and always wants to understand the “why” behind a decision, which makes his own contributions more thoughtful.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-celestial/20">
+            <p class="font-serif text-lg font-semibold text-sand">Vince Boileau</p>
+            <p class="text-xs text-celestial">Managing Partner • Boileau &amp; Co.</p>
+            <button type="button" onclick="openLetterModal('vince')" class="mt-3 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-celestial/15 hover:bg-clay text-sunrise hover:text-white border border-celestial/40 text-xs font-semibold transition-colors">
+              View Full Letter of Recommendation →
+            </button>
+          </div>
+        </article>
+
+        <!-- Endorsement 2: Kelsey Orchard (Client Feedback Only — No Button) -->
+        <article class="rounded-2xl bg-twilightSoft/90 border border-celestial/35 p-6 flex flex-col justify-between shadow-lg">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <p class="text-celestial font-serif text-4xl leading-none">“</p>
+              <span class="px-2.5 py-0.5 rounded-full bg-sunrise/15 border border-sunrise/30 text-[10px] font-semibold uppercase tracking-wider text-sunrise">Client Feedback</span>
+            </div>
+            <p class="text-sm text-sand/90 leading-relaxed">
+              Your materials review was pretty spot on. I loved your note about getting more internal leaders on the podcast... and I LOVE your proposed blog topic of “How to build a professional network when you don’t know anyone yet.”
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-celestial/20">
+            <p class="font-serif text-lg font-semibold text-sand">Kelsey Orchard</p>
+            <p class="text-xs text-celestial">Vice President • Fifth Wheel Freight (Client Presentation Feedback)</p>
+          </div>
+        </article>
+
+        <!-- Endorsement 3: Dr. Timothy Penning (Letter of Recommendation + Button) -->
+        <article class="rounded-2xl bg-twilightSoft/90 border border-celestial/35 p-6 flex flex-col justify-between shadow-lg">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <p class="text-celestial font-serif text-4xl leading-none">“</p>
+              <span class="px-2.5 py-0.5 rounded-full bg-celestial/15 border border-celestial/30 text-[10px] font-semibold uppercase tracking-wider text-celestial">Letter of Recommendation</span>
+            </div>
+            <p class="text-sm text-sand/90 leading-relaxed">
+              His writing went beyond merely comporting to good style to demonstrate strategic thinking and creativity. In him you’ll find a good student ready to contribute professionally on day one.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-celestial/20">
+            <p class="font-serif text-lg font-semibold text-sand">Timothy Penning, PhD, APR, Fellow PRSA</p>
+            <p class="text-xs text-celestial">Professor, School of Communications • Grand Valley State University</p>
+            <button type="button" onclick="openLetterModal('tim')" class="mt-3 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-celestial/15 hover:bg-clay text-sunrise hover:text-white border border-celestial/40 text-xs font-semibold transition-colors">
+              View Full Letter of Recommendation →
+            </button>
+          </div>
+        </article>
+
+        <!-- Endorsement 4: MillerKnoll Client Feedback (Client Feedback Only — No Button) -->
+        <article class="rounded-2xl bg-twilightSoft/90 border border-celestial/35 p-6 flex flex-col justify-between shadow-lg">
+          <div>
+            <p class="font-serif text-lg font-semibold text-sand">MillerKnoll Client Feedback</p>
+            <p class="text-xs text-celestial">Executive Leadership Transition Client Engagement</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Secret Big Three Constellation Easter Egg #3 (Taurus Star Pattern - No Text Labels) -->
+      <div class="mt-12 flex justify-center" aria-hidden="true">
+        <svg class="w-80 h-14 overflow-visible" viewBox="0 0 340 60">
+          <line x1="10" y1="30" x2="95" y2="30" stroke="#C9A96E" stroke-opacity="0.3" stroke-width="1"></line>
+          <line x1="245" y1="30" x2="330" y2="30" stroke="#C9A96E" stroke-opacity="0.3" stroke-width="1"></line>
+          <polyline points="112,16 142,26 168,31 192,38 224,44" fill="none" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></polyline>
+          <polyline points="116,42 146,35 168,31" fill="none" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></polyline>
+          <path class="star-twinkle-1" fill="#E89F65" d="M112 11 L113.5 14.5 L117 16 L113.5 17.5 L112 21 L110.5 17.5 L107 16 L110.5 14.5 Z"></path>
+          <path class="star-twinkle-2" fill="#C9A96E" d="M142 21 L143.5 24.5 L147 26 L143.5 27.5 L142 31 L140.5 27.5 L137 26 L140.5 24.5 Z"></path>
+          <path class="star-twinkle-3" fill="#F6F3EC" d="M168 26 L169.5 29.5 L173 31 L169.5 32.5 L168 36 L166.5 32.5 L163 31 L166.5 29.5 Z"></path>
+          <path class="star-twinkle-1" fill="#C9A96E" d="M116 37 L117.5 40.5 L121 42 L117.5 43.5 L116 47 L114.5 43.5 L111 42 L114.5 40.5 Z"></path>
+          <path class="star-twinkle-2" fill="#E89F65" d="M224 39 L225.5 42.5 L229 44 L225.5 45.5 L224 49 L222.5 45.5 L219 44 L222.5 42.5 Z"></path>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 05 • SKILLS & EVIDENCE MAPPING + RESUME ==================== -->
+  <section id="resume" class="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-16">
+    <!-- Part A: Visible Skills & Evidence Matrix -->
+    <div class="mb-14">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-clay">Section 05 • Competencies &amp; Resume</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-espresso mt-1">Skills &amp; Portfolio Evidence Matrix</h2>
+        </div>
+        <div class="editorial-rule w-28 rounded-full"></div>
+      </div>
+
+      <p class="text-sm text-espresso/80 mb-6 max-w-3xl">
+        A direct mapping between core Advertising, Public Relations, and Experiential Marketing competencies and the concrete deliverables in this portfolio.
+      </p>
+
+      <div class="overflow-x-auto rounded-2xl border border-espresso/15 bg-white/90 shadow-sm">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="bg-twilight text-sand text-xs uppercase tracking-wider">
+              <th class="py-3.5 px-4 font-semibold">Professional Competency</th>
+              <th class="py-3.5 px-4 font-semibold">Portfolio Artifact(s)</th>
+              <th class="py-3.5 px-4 font-semibold">Measurable Evidence &amp; Methods</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-espresso/10">
+            <tr class="hover:bg-sand/60">
+              <td class="py-3.5 px-4 font-semibold text-espresso">Primary Research &amp; Evaluation</td>
+              <td class="py-3.5 px-4 text-clayDeep font-medium">MillerKnoll Executive Transition Campaign</td>
+              <td class="py-3.5 px-4 text-espresso/85">Designed &amp; analyzed Qualtrics internal (N=19) and external (N=135) surveys plus qualitative focus group insights.</td>
+            </tr>
+            <tr class="hover:bg-sand/60">
+              <td class="py-3.5 px-4 font-semibold text-espresso">Corporate Audit &amp; Strategic Planning</td>
+              <td class="py-3.5 px-4 text-clayDeep font-medium">Fifth Wheel Freight Communication Audit &amp; Plan</td>
+              <td class="py-3.5 px-4 text-espresso/85">Executed internal/external communications audit and 4-public strategic plan, anti-fraud paper, and recruitment outreach suite.</td>
+            </tr>
+            <tr class="hover:bg-sand/60">
+              <td class="py-3.5 px-4 font-semibold text-espresso">Agency Campaign &amp; Activation Execution</td>
+              <td class="py-3.5 px-4 text-clayDeep font-medium">Boileau &amp; Co. Summer 2026 Internship</td>
+              <td class="py-3.5 px-4 text-espresso/85">Led Ottawa News Network focus-group Meta ads, <em>The Recruiter’s Job Fair Playbook</em>, and multi-client content calendars.</td>
+            </tr>
+            <tr class="hover:bg-sand/60">
+              <td class="py-3.5 px-4 font-semibold text-espresso">Visual Identity &amp; Creative Direction</td>
+              <td class="py-3.5 px-4 text-clayDeep font-medium">Graphic Design &amp; Creative Direction Portfolio</td>
+              <td class="py-3.5 px-4 text-espresso/85">Crafted typography, grid structures, color theory systems, and print-ready brand compositions.</td>
+            </tr>
+            <tr class="hover:bg-sand/60">
+              <td class="py-3.5 px-4 font-semibold text-espresso">Industry Analysis &amp; Editorial Commentary</td>
+              <td class="py-3.5 px-4 text-clayDeep font-medium">Strategic Perspectives (Think Pieces)</td>
+              <td class="py-3.5 px-4 text-espresso/85">Authored 3 C-suite brand analyses examining radical transparency (The Ordinary), founder alignment (Dairy Boy), and broadcast disruption (Lionsgate).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Part B: On-Page ATS-Clean Resume Snapshot + Printable Modal Trigger -->
+    <div class="rounded-3xl bg-white/95 border border-espresso/15 p-6 sm:p-10 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-espresso/15">
+        <div>
+          <h3 class="font-serif text-3xl font-bold text-espresso">Zackery Vi Walters</h3>
+          <p class="text-sm text-espresso/75 mt-1">
+            Allendale / Grand Rapids, MI (Open to Relocation) • <span class="text-clayDeep font-medium">zackeryvwalters@gmail.com</span> • LinkedIn: <a href="https://www.linkedin.com/in/zackery-walters-b35224278" target="_blank" rel="noopener noreferrer" class="font-medium underline underline-offset-2 hover:text-clayDeep">Zackery Walters</a>
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <button type="button" onclick="openLetterModal('resume')" class="px-4 py-2 rounded-full bg-twilight hover:bg-clay text-sand text-xs font-semibold uppercase tracking-wider transition-colors">
+            View Resume PDF
+          </button>
+          <a href="pdfs/zackery-vi-walters-resume.pdf" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-clay hover:bg-clayDeep text-white text-xs font-semibold uppercase tracking-wider transition-colors">
+            Open in New Tab ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pt-6 text-sm">
+        <!-- Education & Skills -->
+        <div class="md:col-span-5 space-y-6">
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-[0.18em] text-clay mb-2">Education</h4>
+            <p class="font-bold text-espresso">Grand Valley State University</p>
+            <p class="text-espresso/85">B.S. in Advertising &amp; Public Relations</p>
+            <p class="text-espresso/85">Minor in Marketing • Class of 2027</p>
+            <p class="text-xs font-semibold text-sage mt-1">3.625 Overall GPA • 3.819 Major GPA • 3.850 Minor GPA</p>
+          </div>
+
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-[0.18em] text-clay mb-2">Core Competencies</h4>
+            <ul class="space-y-1.5 text-espresso/85 text-xs leading-relaxed">
+              <li>• <strong>Experiential &amp; Brand:</strong> Live Activations, Brand Ambassadorship, Guest Flow Design, Grassroots Outreach, Public Speaking</li>
+              <li>• <strong>Research &amp; Strategy:</strong> Qualtrics Survey Design &amp; Analysis, Focus Group Moderation, Stakeholder Segmentation, Campaign Planning</li>
+              <li>• <strong>Creative &amp; Digital:</strong> AP Style Copywriting, Meta Ads Manager, Graphic Design &amp; Layout, Canva</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Experience Highlights -->
+        <div class="md:col-span-7 space-y-5">
+          <h4 class="text-xs font-bold uppercase tracking-[0.18em] text-clay">Selected Experience</h4>
+
+          <div>
+            <div class="flex flex-wrap justify-between gap-1 font-bold text-espresso">
+              <span>Strategic Communications Intern — Boileau &amp; Co.</span>
+              <span class="text-xs font-medium text-espresso/65">Summer 2026</span>
+            </div>
+            <p class="text-xs text-espresso/80 mt-1 leading-relaxed">
+              Planned and managed Ottawa News Network focus-group Meta ads, authored <em>The Recruiter’s Job Fair Playbook</em>, and produced multi-client content calendars, blogs, and audience segmentation strategies.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap justify-between gap-1 font-bold text-espresso">
+              <span>Student-Athlete — Grand Valley State University Laker Dance Team</span>
+              <span class="text-xs font-medium text-espresso/65">Allendale, MI</span>
+            </div>
+            <p class="text-xs text-espresso/80 mt-1 leading-relaxed">
+              Compete at a national level and perform at all home football and basketball games while upholding 24/7 brand accountability; volunteer at community events and support fundraising and awareness activations through empathetic engagement.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap justify-between gap-1 font-bold text-espresso">
+              <span>Lead Researcher &amp; External Tactics Strategist — MillerKnoll Client Engagement</span>
+              <span class="text-xs font-medium text-espresso/65">Fall 2026</span>
+            </div>
+            <p class="text-xs text-espresso/80 mt-1 leading-relaxed">
+              Analyzed internal (N=19) and external (N=135) Qualtrics surveys and focus groups to guide executive transition communications and community workspace donations.
+            </p>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap justify-between gap-1 font-bold text-espresso">
+              <span>Corporate Communications Consultant — Fifth Wheel Freight Engagement</span>
+              <span class="text-xs font-medium text-espresso/65">Fall 2026</span>
+            </div>
+            <p class="text-xs text-espresso/80 mt-1 leading-relaxed">
+              Executed an internal/external communications audit and four-public strategic plan under VP Kelsey Orchard, delivering an anti-fraud position paper, recruitment brochure, and shadow-day direct mail kit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 06 • CONTACT & FOOTER (NIGHT-SKY BAND) ==================== -->
+  <footer id="contact" class="relative bg-twilight text-sand pt-16 pb-12 border-t border-celestial/35 overflow-hidden">
+    <div class="shooting-star shooting-star-delayed" style="top: 22%; right: 18%;"></div>
+
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-6">
+      <p class="text-xs font-bold uppercase tracking-[0.22em] text-celestial">Section 06 • Let’s Connect</p>
+      <h2 class="font-serif text-3xl sm:text-5xl font-semibold text-sand">
+        Ready to Build Brand Experiences People Remember?
+      </h2>
+      <p class="text-sm sm:text-base text-sand/80 max-w-2xl mx-auto leading-relaxed">
+        Whether you are hiring for experiential marketing, brand ambassadorship, or strategic communications—or simply want to trade ideas out of the box—I would love to connect.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-3.5 pt-2">
+        <a href="mailto:zackeryvwalters@gmail.com" class="px-6 py-3 rounded-full bg-clay hover:bg-clayDeep text-white text-sm font-semibold tracking-wide transition-colors shadow-md">
+          Email Zackery
+        </a>
+        <button type="button" onclick="copyEmailAddress()" class="px-6 py-3 rounded-full bg-twilightSoft hover:bg-white/10 text-sand border border-celestial/45 text-sm font-semibold tracking-wide transition-colors">
+          Copy Email Address
+        </button>
+        <a href="https://www.linkedin.com/in/zackery-walters-b35224278" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full bg-twilightSoft hover:bg-white/10 text-celestial border border-celestial/45 text-sm font-semibold tracking-wide transition-colors">
+          LinkedIn Profile ↗
+        </a>
+      </div>
+
+      <!-- Toast Notification -->
+      <div id="toast-banner" class="hidden max-w-xs mx-auto px-4 py-2 rounded-full bg-sage text-white text-xs font-semibold shadow-lg">
+        Copied zackeryvwalters@gmail.com to clipboard!
+      </div>
+
+      <div class="pt-10 border-t border-celestial/20 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-sand/60">
+        <p>© 2026 Zackery Vi Walters • Strategic Communications &amp; Brand Reputation Portfolio</p>
+        <p class="text-celestial/80">Allendale &amp; Grand Rapids, Michigan</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PRINTABLE 1-PAGE RESUME MODAL ==================== -->
+  <div id="resume-modal" class="fixed inset-0 z-50 hidden bg-twilight/85 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="resume-modal-heading">
+    <div class="bg-white text-espresso rounded-3xl max-w-4xl w-full max-h-[90vh] flex flex-col border border-celestial shadow-2xl overflow-hidden">
+      <div class="no-print bg-twilight text-sand px-6 py-3.5 flex items-center justify-between gap-3 border-b border-celestial/35">
+        <span id="resume-modal-heading" class="text-xs font-semibold uppercase tracking-wider text-celestial">Zackery Vi Walters • Printable Resume</span>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="window.print()" class="px-4 py-1.5 rounded-full bg-clay hover:bg-clayDeep text-white text-xs font-semibold uppercase tracking-wider transition-colors">
+            Print / Save PDF
+          </button>
+          <button type="button" onclick="closeResumeModal()" aria-label="Close resume modal" class="w-8 h-8 rounded-full bg-twilightSoft hover:bg-clay text-sand flex items-center justify-center text-base font-bold transition-colors">
+            ×
+          </button>
+        </div>
+      </div>
+
+      <div id="printable-resume-sheet" class="p-6 sm:p-10 overflow-y-auto space-y-5 text-sm">
+        <div class="border-b-2 border-twilight pb-3 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+          <div>
+            <h2 class="font-serif text-3xl font-bold text-twilight">ZACKERY VI WALTERS</h2>
+            <p class="text-xs font-bold uppercase tracking-widest text-clayDeep mt-0.5">Experiential Marketing, Brand Ambassadorship &amp; Strategic Communications</p>
+          </div>
+          <div class="text-xs text-espresso/75 sm:text-right">
+            <p class="font-semibold text-twilight">Allendale / Grand Rapids, MI (Open to Relocation)</p>
+            <p>zackeryvwalters@gmail.com • linkedin.com/in/zackery-walters</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-widest text-clayDeep mb-1">Education</h3>
+          <p class="font-bold text-twilight">Grand Valley State University (GVSU) — <span class="font-normal">Allendale, MI • Expected May 2027</span></p>
+          <p class="text-xs text-espresso/85">B.S. in Advertising &amp; Public Relations | Minor in Marketing • 3.625 Overall GPA | 3.819 Major GPA | 3.850 Minor GPA</p>
+        </div>
+
+        <div class="space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-clayDeep">Experience</h3>
+
+          <div>
+            <div class="flex justify-between font-bold text-twilight text-xs sm:text-sm">
+              <span>Strategic Communications Intern — Boileau &amp; Co. (Holland, MI)</span>
+              <span>Summer 2026</span>
+            </div>
+            <ul class="list-disc pl-5 text-xs text-espresso/85 space-y-1 mt-1">
+              <li>Planned, wrote, designed, and managed an ongoing Meta ads focus-group recruitment campaign for Ottawa News Network.</li>
+              <li>Authored <em>The Recruiter’s Job Fair Playbook</em> and developed multi-client social calendars, blogs, and audience segmentation strategies.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex justify-between font-bold text-twilight text-xs sm:text-sm">
+              <span>Student-Athlete — Grand Valley State University Laker Dance Team (Allendale, MI)</span>
+              <span>2023 – 2026</span>
+            </div>
+            <ul class="list-disc pl-5 text-xs text-espresso/85 space-y-1 mt-1">
+              <li>Compete at a national level and perform at all home football and basketball games while upholding 24/7 brand accountability.</li>
+              <li>Volunteer at community events and support community fundraising and awareness activations through empathetic, face-to-face engagement with West Michigan families and supporters.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex justify-between font-bold text-twilight text-xs sm:text-sm">
+              <span>Lead Researcher &amp; External Tactics Strategist — MillerKnoll Client Engagement (Zeeland, MI)</span>
+              <span>Fall 2026</span>
+            </div>
+            <ul class="list-disc pl-5 text-xs text-espresso/85 space-y-1 mt-1">
+              <li>Designed and analyzed internal (N=19) and external (N=135) Qualtrics surveys and focus groups to guide executive transition communications and local small-business workspace donations.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex justify-between font-bold text-twilight text-xs sm:text-sm">
+              <span>Corporate Communications Consultant — Fifth Wheel Freight Client Engagement (Grand Rapids, MI)</span>
+              <span>Fall 2026</span>
+            </div>
+            <ul class="list-disc pl-5 text-xs text-espresso/85 space-y-1 mt-1">
+              <li>Executed an internal/external communications audit and four-public strategic plan under VP Kelsey Orchard, delivering an anti-fraud position paper, recruitment brochure, and shadow-day direct mail kit.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-widest text-clayDeep mb-1">Skills &amp; Tools</h3>
+          <p class="text-xs text-espresso/85 leading-relaxed">
+            <strong>Strategy &amp; Research:</strong> Qualtrics Survey Design &amp; Analysis, Focus Group Moderation, Stakeholder Segmentation, Live Brand Activations, Public Speaking • <strong>Creative &amp; Digital:</strong> AP Style Writing, Meta Ads Manager, Graphic Design &amp; Typography, Canva
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ENDORSEMENT LETTER, PDF & COMMENTARY VIEWER MODAL (MINIMIZED -> MAXIMIZED) ==================== -->
+  <div id="letter-modal" class="fixed inset-0 z-50 hidden bg-twilight/80 backdrop-blur-sm flex items-center justify-center p-4 transition-all" role="dialog" aria-modal="true" aria-labelledby="letter-modal-title">
+    <div id="letter-modal-dialog" class="bg-sand text-espresso rounded-3xl max-w-4xl w-full h-[86vh] flex flex-col border border-celestial shadow-2xl overflow-hidden transition-all duration-300">
+      <!-- Top Window Controls Bar -->
+      <div class="bg-twilight text-sand px-5 py-3 flex items-center justify-between gap-3 border-b border-celestial/35 shrink-0">
+        <div class="min-w-0">
+          <p id="letter-modal-eyebrow" class="text-[10px] font-bold uppercase tracking-wider text-celestial truncate">Document Preview</p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <a id="modal-newtab-link" href="#" target="_blank" rel="noopener noreferrer" class="hidden px-3 py-1 rounded-full bg-celestial/20 hover:bg-celestial hover:text-twilight text-celestial border border-celestial/40 text-[11px] font-semibold transition-colors">
+            Open PDF in New Tab ↗
+          </a>
+          <button type="button" id="modal-maximize-btn" onclick="toggleLetterModalSize()" class="px-3 py-1 rounded-full bg-twilightSoft hover:bg-clay text-sand border border-celestial/40 text-[11px] font-semibold transition-colors">
+            Expand Full Screen ↗
+          </button>
+          <button type="button" onclick="closeLetterModal()" aria-label="Close modal" class="w-7 h-7 rounded-full bg-twilightSoft hover:bg-clay text-sand flex items-center justify-center text-sm font-bold transition-colors">
+            ×
+          </button>
+        </div>
+      </div>
+
+      <!-- Scrollable Document / PDF Content Body -->
+      <div class="p-5 sm:p-6 overflow-y-auto flex-1 flex flex-col">
+        <h3 id="letter-modal-title" class="font-serif text-2xl font-semibold text-espresso mb-3 shrink-0">Document Preview</h3>
+        <div id="letter-modal-body" class="text-sm text-espresso/85 leading-relaxed space-y-3 flex-1 flex flex-col"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== VANILLA JAVASCRIPT ==================== -->
+  <script>
+    // 1. HERO VISUAL IDENTITY & PHOTO CAROUSEL (7-Second Auto-Advance)
+    // Place your 5 photos in an 'images/' folder using these filenames (or replace imageSrc with your hosted URLs):
+    const heroSlides = [
+      {
+        title: 'Zackery Vi Walters — Strategic Communicator',
+        sub: 'GVSU Advertising & Public Relations • Class of 2027',
+        badge: 'Boileau & Co. Cohort',
+        imageSrc: 'images/headshot.jpg',
+        objectPosition: 'center 20%',
+        quote: '“Why try to fit in a box when all the good things in life come from taking it out of the box.”',
+        detail: 'Blending primary research, radical transparency, and human-first live brand experiences.'
+      },
+      {
+        title: '24/7 Brand Accountability & Live Presence',
+        sub: 'GVSU Laker Dance Team • National-Level Collegiate Athletics',
+        badge: 'Live Presence',
+        imageSrc: 'images/dance-action.jpg',
+        objectPosition: 'center 85%',
+        quote: 'Presence, discipline, and micro-level precision under national competition lights.',
+        detail: 'Representing GVSU across football, basketball, and national collegiate dance stages.'
+      },
+      {
+        title: 'Community Outreach & Grassroots Ambassadorship',
+        sub: 'Gilda’s Walk Grand Rapids • West Michigan Community',
+        badge: 'Community Impact',
+        imageSrc: 'images/gildas-walk.jpg',
+        objectPosition: 'center 30%',
+        quote: 'Empathetic, face-to-face connection with West Michigan families and supporters.',
+        detail: 'Volunteering alongside teammates to build warm, authentic community relationships.'
+      },
+      {
+        title: 'Out-of-the-Box Agency Storytelling',
+        sub: 'Boileau & Co. Summer 2026 Wrap-Up Presentation • Holland, MI',
+        badge: 'Agency Life',
+        imageSrc: 'images/boileau-presentation.jpg',
+        objectPosition: 'center 35%',
+        quote: 'Presenting “Expectations Going In” to the Boileau & Co. team.',
+        detail: 'Twelve weeks of client research, Meta ads strategy, and creative collaboration.'
+      },
+      {
+        title: 'Representing Both Program & University',
+        sub: 'GVSU Laker Dance Team 2026 Summer Clinic • Allendale, MI',
+        badge: 'Campus Ambassadorship',
+        imageSrc: 'images/dance-clinic.jpg',
+        objectPosition: 'center 35%',
+        quote: 'Welcoming prospective dancers and families to Grand Valley State University.',
+        detail: 'Bridging athletic leadership and campus pride in live prospective-student clinics.'
+      }
+    ];
+
+    let currentHeroIndex = 0;
+    let heroTimer = null;
+
+    function renderHeroCarousel() {
+      const container = document.getElementById('hero-carousel-container');
+      const dotsContainer = document.getElementById('hero-carousel-dots');
+      const titleEl = document.getElementById('hero-slide-title');
+      const subEl = document.getElementById('hero-slide-sub');
+      const indexEl = document.getElementById('hero-slide-index');
+      if (!container || !dotsContainer) return;
+
+      const slide = heroSlides[currentHeroIndex];
+
+      container.innerHTML = `
+        <div class="w-full h-full relative bg-gradient-to-br from-twilightSoft via-twilight to-[#12151D]">
+          <img
+            src="${slide.imageSrc}"
+            alt="${slide.title}"
+            style="object-position: ${slide.objectPosition};"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            class="w-full h-full object-cover"
+          />
+          <div style="display: none;" class="w-full h-full p-6 sm:p-8 flex-col justify-between">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-celestial/15 border border-celestial/35 text-[11px] font-bold uppercase tracking-wider text-celestial">
+                ${slide.badge}
+              </span>
+              <svg class="w-5 h-5 text-sunrise/80" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2 L14.2 9.8 L22 12 L14.2 14.2 L12 22 L9.8 14.2 L2 12 L9.8 9.8 Z" />
+              </svg>
+            </div>
+            <div class="my-auto py-4 space-y-4">
+              <p class="font-serif italic text-2xl sm:text-[26px] text-sand leading-snug">
+                ${slide.quote}
+              </p>
+              <div class="h-0.5 w-14 bg-clay rounded-full"></div>
+              <p class="text-xs sm:text-sm text-sand/80 leading-relaxed">
+                ${slide.detail}
+              </p>
+            </div>
+            <div class="pt-3 border-t border-celestial/20 flex items-center justify-between text-[11px] text-celestial/90">
+              <span>Zackery Vi Walters</span>
+              <span>Photo Slot: ${slide.imageSrc}</span>
+            </div>
+          </div>
+          <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-twilight/80 backdrop-blur-sm border border-celestial/35 text-[11px] font-bold uppercase tracking-wider text-celestial">
+            ${slide.badge}
+          </div>
+        </div>
+      `;
+
+      if (titleEl) titleEl.textContent = slide.title;
+      if (subEl) subEl.textContent = slide.sub;
+      if (indexEl) indexEl.textContent = String(currentHeroIndex + 1);
+
+      dotsContainer.innerHTML = heroSlides.map((_, i) => `
+        <button type="button" onclick="goToHeroSlide(${i})" aria-label="Go to slide ${i + 1}" class="h-2 rounded-full transition-all ${i === currentHeroIndex ? 'w-6 bg-sunrise' : 'w-2 bg-sand/30 hover:bg-sand/60'}"></button>
+      `).join('');
+    }
+
+    function nextHeroSlide() {
+      currentHeroIndex = (currentHeroIndex + 1) % heroSlides.length;
+      renderHeroCarousel();
+      resetHeroTimer();
+    }
+
+    function prevHeroSlide() {
+      currentHeroIndex = (currentHeroIndex - 1 + heroSlides.length) % heroSlides.length;
+      renderHeroCarousel();
+      resetHeroTimer();
+    }
+
+    function goToHeroSlide(index) {
+      currentHeroIndex = index;
+      renderHeroCarousel();
+      resetHeroTimer();
+    }
+
+    function resetHeroTimer() {
+      if (heroTimer) clearInterval(heroTimer);
+      heroTimer = setInterval(() => {
+        currentHeroIndex = (currentHeroIndex + 1) % heroSlides.length;
+        renderHeroCarousel();
+      }, 7000);
+    }
+
+    // 2. CURATED 5 PORTFOLIO ARTIFACTS WITH COLLAPSIBLE CONTEXTUAL ANNOTATIONS
+    const artifactsData = [
+      {
+        id: 'millerknoll',
+        category: 'research',
+        tag: 'Client Campaign Engagement &bull; Primary Research &amp; Strategy',
+        title: 'MillerKnoll Executive Leadership Transition Campaign Plan',
+        summary: 'Internal and external leadership transition campaign built on primary Qualtrics survey data (N=154 combined) and focus group insights for MillerKnoll.',
+        previewModalKey: 'millerknoll',
+        previewButtonLabel: 'View Campaign Work',
+        annotation: {
+          context: 'During an executive leadership transition, MillerKnoll needed a cohesive internal and external communication strategy to maintain employee confidence, stakeholder trust, and West Michigan community goodwill.',
+          role: 'Serving as Lead Researcher and External Tactics Strategist, I designed and analyzed the internal (N=19) and external (N=135) Qualtrics surveys, moderated focus group insights, and originated local external outreach tactics.',
+          choices: 'Rather than relying on generic corporate announcements, I paired an executive Morning Debrief Kit with a Zeeland/Holland small-business workspace furniture donation, a Crain&rsquo;s Grand Rapids Business earned-media pitch, and tiered handwritten partner notes.',
+          learning: 'This project demonstrates quantitative and qualitative research fluency translated into actionable campaign strategy, earning direct client praise as &ldquo;most creative agency by a landslide.&rdquo;',
+          revision: 'Iterative stakeholder and peer review sessions pushed our team to tighten survey cross-tabulations and anchor every external activation directly to measurable stakeholder trust benchmarks.',
+          ethics: 'All survey and focus group participants provided informed, anonymous consent under PRSA research standards, and our furniture donation tactic prioritized underserved local small businesses in West Michigan.'
+        }
+      },
+      {
+        id: 'fwf',
+        category: 'research',
+        tag: 'Corporate Communications &bull; Audit &amp; Strategic Plan',
+        title: 'Fifth Wheel Freight Communication Audit &amp; Plan',
+        summary: 'Internal and external communications audit paired with a four-public strategic plan, logistics fraud position paper, and early-talent recruitment suite.',
+        previewModalKey: 'fwf',
+        previewButtonLabel: 'View Audit & Plan Work',
+        annotation: {
+          context: 'Rapidly growing logistics brokerage Fifth Wheel Freight needed a diagnostic audit of its internal culture and external recruitment materials alongside a strategic plan to address industry freight fraud and early-career talent pipelines.',
+          role: 'When VP Kelsey Orchard brought Fifth Wheel Freight&rsquo;s communication challenges to us to refine their objectives, goals, and outreach strategy, I took direction to execute the internal/external communications audit and four-public strategic plan—authoring the anti-fraud position paper, high school shadowing direct-mail kit, recruitment brochure, and VNR script.',
+          choices: 'I applied two-way symmetrical public relations principles—recommending internal leader podcast spotlights, segmented career newsletters, QR-enabled direct mail to lower student RSVP barriers, and transparent anti-fraud thought leadership.',
+          learning: 'This artifact proves my ability to diagnose organizational communication gaps and write high-stakes corporate deliverables that align directly with client business objectives.',
+          revision: 'Following VP Kelsey Orchard&rsquo;s direct presentation feedback, I refined the direct-mail RSVP flow to integrate digital QR sign-ups alongside physical mailers to maximize student conversion.',
+          ethics: 'The plan prioritizes radical transparency in carrier-vetting disclosures to protect shippers from double-brokering fraud while expanding equitable career shadowing access for local high school students.'
+        }
+      },
+      {
+        id: 'boileau',
+        category: 'agency',
+        tag: 'Summer 2026 Agency Cohort &bull; Boileau &amp; Co.',
+        title: 'Boileau &amp; Co. Summer 2026 Strategic Communications Internship',
+        summary: 'Twelve-week agency internship spanning Ottawa News Network focus-group Meta ads, The Recruiter&rsquo;s Job Fair Playbook, and multi-client content strategy.',
+        externalLink: 'https://boileau.co/insights/the-recruiters-job-fair-playbook-how-employers-attract-better-candidates-and-see-real-roi/',
+        externalLinkLabel: 'Read The Recruiter’s Job Fair Playbook ↗',
+        previewModalKey: 'boileau',
+        previewButtonLabel: 'Preview Internship Work',
+        annotation: {
+          context: 'Selected for Boileau &amp; Co.&rsquo;s 12-week in-person strategic communications cohort in Holland, Michigan, I supported real client research, digital advertising, and experiential recruitment strategy across seven industries.',
+          role: 'I planned, wrote, designed, and managed an ongoing Meta ads recruitment campaign for Ottawa News Network focus groups, authored The Recruiter&rsquo;s Job Fair Playbook, and developed content calendars and audience segmentation reports.',
+          choices: 'To move beyond passive booth traffic and low-diversity research samples, I paired hyper-local geographic ad targeting with intentional trade-show booth layout and engagement strategies designed to spark candid two-way conversations.',
+          learning: 'Managing live ad spend, client deadlines, and multi-industry brand voices strengthened my professional agility—earning recognition from Managing Partner Vince Boileau as one of the strongest interns in the program&rsquo;s history.',
+          revision: 'Midway through the summer, I proactively requested direct feedback from the agency team, applying their critiques to sharpen my copywriting conciseness and strategic framing.',
+          ethics: 'Our Ottawa News Network recruitment campaign intentionally eliminated demographic blind spots by reaching underrepresented Ottawa County residents so local journalism reflects the entire community.'
+        }
+      },
+      {
+        id: 'art209',
+        category: 'creative',
+        tag: 'Independent Visual Exploration &bull; Brand Systems &amp; Direction',
+        title: 'Graphic Design &amp; Creative Direction Portfolio',
+        summary: 'Personal design exploration showcasing typography, color harmony, layout hierarchy, and cohesive creative direction across print and digital brand systems.',
+        previewModalKey: 'art209',
+        previewButtonLabel: 'Preview Graphic Design Portfolio',
+        annotation: {
+          context: 'Built as an independent creative exploration for myself, this collection reflects my passion for visual storytelling—where typography, color, and composition communicate brand emotion before a single paragraph is read.',
+          role: 'I independently conceptualized, designed, and refined every visual piece in this portfolio, experimenting with typographic posters, editorial layouts, and cohesive brand identity systems.',
+          choices: 'I paired disciplined grid structures and intentional negative space with warm earth-toned palettes and expressive type contrast—balancing visual clarity with distinctive personal artistic direction.',
+          learning: 'Developing these compositions independently strengthened my eye for micro-level alignment, color theory, and print-ready execution across brand collateral and experiential graphics.',
+          revision: 'Through self-directed iteration and peer feedback, I tightened typographic hierarchy, refined spacing tolerances, and stripped away decorative clutter so each visual concept lands cleanly.',
+          ethics: 'Every layout prioritizes legible contrast ratios, accessible hierarchy, and original vector and photographic assets with full respect for intellectual property and visual attribution standards.'
+        }
+      },
+      {
+        id: 'perspectives',
+        category: 'creative',
+        tag: 'Industry Commentary Series &bull; Brand &amp; Cultural Analysis',
+        title: 'Strategic Perspectives: Brand Transparency, Founder Alignment &amp; Cultural Disruption',
+        summary: 'Three-part editorial commentary series examining Lionsgate&rsquo;s live midterm broadcast takeover, Paige Paul&rsquo;s Dairy Boy, and The Ordinary&rsquo;s radical transparency.',
+        previewModalKey: 'perspectives',
+        previewButtonLabel: 'Read 3-Part Think Piece Series',
+        annotation: {
+          context: 'Modern strategic communicators must translate fast-moving cultural, beauty, and entertainment news into actionable C-suite counsel grounded in public relations theory and business acumen.',
+          role: 'I independently researched, synthesized, and authored all three essays—connecting real-time media case studies (Lionsgate, Dairy Boy, and The Ordinary) to Arthur W. Page Principles and symmetrical communication models.',
+          choices: 'Instead of summarizing headlines, I contrasted Lionsgate&rsquo;s high-stakes midterm broadcast disruption against Paige Paul&rsquo;s nostalgic founder alignment and The Ordinary&rsquo;s &ldquo;90% action, 10% talk&rdquo; vertical integration.',
+          learning: 'These commentaries demonstrate my ability to evaluate brand risk, distinguish short-term promotional outputs from durable stakeholder trust outcomes, and write with a distinct, persuasive industry voice.',
+          revision: 'To prepare these pieces for executive readers, I tightened each thesis, elevated the editorial structure, and added concise strategic takeaways for busy decision-makers.',
+          ethics: 'Across all three essays, I advocate against performative spin and opaque pricing—championing honest ingredient education, lived founder integrity, and respectful audience intelligence.'
+        }
+      }
+    ];
+
+    const expandedArtifactIds = new Set();
+
+    function toggleArtifactExpand(id) {
+      if (expandedArtifactIds.has(id)) {
+        expandedArtifactIds.delete(id);
+      } else {
+        expandedArtifactIds.add(id);
+      }
+      const activeBtn = document.querySelector('.artifact-filter-btn.bg-twilight');
+      const currentFilter = activeBtn ? activeBtn.getAttribute('data-filter') : 'all';
+      renderArtifacts(currentFilter);
+    }
+
+    function renderArtifacts(filter = 'all') {
+      const grid = document.getElementById('artifacts-grid');
+      if (!grid) return;
+
+      const filtered = filter === 'all'
+        ? artifactsData
+        : artifactsData.filter(item => item.category === filter);
+
+      grid.innerHTML = filtered.map((art, idx) => {
+        const isExpanded = expandedArtifactIds.has(art.id);
+        return `
+        <article class="rounded-3xl bg-white/95 border border-espresso/12 p-6 sm:p-7 shadow-sm hover:shadow-md transition-all">
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div class="space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-sandDark text-espresso/80 text-[10px] font-bold uppercase tracking-wider">
+                  Artifact 0${idx + 1}
+                </span>
+                <p class="text-xs font-bold uppercase tracking-wider text-clay">${art.tag}</p>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-[28px] font-semibold text-espresso leading-tight">${art.title}</h3>
+            </div>
+          </div>
+
+          <p class="text-sm text-espresso/80 mt-3 leading-relaxed">
+            ${art.summary}
+          </p>
+
+          <!-- Compact Action Row: Expand Annotation + Preview / External Link -->
+          <div class="mt-5 pt-4 border-t border-espresso/10 flex flex-wrap items-center justify-between gap-3">
+            <button type="button" onclick="toggleArtifactExpand('${art.id}')" aria-expanded="${isExpanded}" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sandDark hover:bg-clay hover:text-white text-espresso text-xs font-semibold uppercase tracking-wider transition-colors">
+              <span>${isExpanded ? 'Collapse Details' : 'Expand Contextual Annotation'}</span>
+              <span class="transition-transform duration-200 ${isExpanded ? 'rotate-180' : ''}">&#9662;</span>
+            </button>
+
+            <div class="flex flex-wrap items-center gap-2.5">
+              ${art.externalLink ? `
+                <a href="${art.externalLink}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-twilight hover:bg-clay text-sand text-xs font-semibold uppercase tracking-wider transition-colors shadow-sm">
+                  ${art.externalLinkLabel}
+                </a>
+              ` : ''}
+              ${art.previewModalKey ? `
+                <button type="button" onclick="openLetterModal('${art.previewModalKey}')" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-twilight hover:bg-clay text-sand text-xs font-semibold uppercase tracking-wider transition-colors shadow-sm">
+                  ${art.previewButtonLabel} &rarr;
+                </button>
+              ` : ''}
+            </div>
+          </div>
+
+          <!-- Collapsible Contextual Annotation Section -->
+          ${isExpanded ? `
+            <div class="mt-5 rounded-2xl bg-sand/75 border border-espresso/10 p-5 sm:p-6">
+              <div class="mb-4">
+                <span class="text-xs font-bold uppercase tracking-[0.15em] text-twilight">Contextual Annotation</span>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-[13.5px] leading-relaxed text-espresso/90">
+                <div class="bg-white/85 rounded-xl p-3.5 border border-espresso/5">
+                  <p class="font-bold text-clayDeep uppercase tracking-wider text-[11px] mb-1">1. Context &amp; Purpose</p>
+                  <p>${art.annotation.context}</p>
+                </div>
+                <div class="bg-white/85 rounded-xl p-3.5 border border-espresso/5">
+                  <p class="font-bold text-clayDeep uppercase tracking-wider text-[11px] mb-1">2. My Role &amp; Contribution</p>
+                  <p>${art.annotation.role}</p>
+                </div>
+                <div class="bg-white/85 rounded-xl p-3.5 border border-espresso/5">
+                  <p class="font-bold text-clayDeep uppercase tracking-wider text-[11px] mb-1">3. Strategic Choices</p>
+                  <p>${art.annotation.choices}</p>
+                </div>
+                <div class="bg-white/85 rounded-xl p-3.5 border border-espresso/5">
+                  <p class="font-bold text-clayDeep uppercase tracking-wider text-[11px] mb-1">4. Evidence of Learning</p>
+                  <p>${art.annotation.learning}</p>
+                </div>
+                <div class="bg-white/85 rounded-xl p-3.5 border border-espresso/5">
+                  <p class="font-bold text-clayDeep uppercase tracking-wider text-[11px] mb-1">5. Revision &amp; Feedback</p>
+                  <p>${art.annotation.revision}</p>
+                </div>
+                <div class="bg-white/85 rounded-xl p-3.5 border border-espresso/5">
+                  <p class="font-bold text-clayDeep uppercase tracking-wider text-[11px] mb-1">6. Ethics &amp; Inclusion</p>
+                  <p>${art.annotation.ethics}</p>
+                </div>
+              </div>
+            </div>
+          ` : ''}
+        </article>
+      `}).join('');
+    }
+
+    function filterArtifacts(category) {
+      document.querySelectorAll('.artifact-filter-btn').forEach(btn => {
+        const isActive = btn.getAttribute('data-filter') === category;
+        btn.className = isActive
+          ? 'artifact-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-twilight text-sand border border-twilight transition-colors'
+          : 'artifact-filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-white text-espresso/80 border border-espresso/15 hover:border-clay transition-colors';
+      });
+      renderArtifacts(category);
+    }
+
+    // 3. ENDORSEMENT LETTER, PDF & EDITORIAL COMMENTARY VIEWER MODAL (MINIMIZED -> MAXIMIZED)
+    const letterDetails = {
+      vince: {
+        eyebrow: 'Official Letter of Recommendation • Boileau & Co.',
+        title: 'Vince Boileau — Managing Partner, Boileau & Co.',
+        pdfUrl: 'pdfs/vince-boileau-letter.pdf#view=FitH'
+      },
+      tim: {
+        eyebrow: 'Official Letter of Recommendation • Grand Valley State University (Dec. 8, 2026)',
+        title: 'Timothy Penning, PhD, APR, Fellow PRSA — Professor, School of Communications',
+        pdfUrl: 'pdfs/tim-penning-letter.pdf#view=FitH'
+      },
+      millerknoll: {
+        eyebrow: 'Client Campaign Engagement • Deliverable Preview',
+        title: 'MillerKnoll Executive Leadership Transition Campaign Plan',
+        pdfUrl: 'pdfs/millerknoll-campaign.pdf#view=FitH'
+      },
+      fwf: {
+        eyebrow: 'Corporate Communications • Client Deliverable Preview',
+        title: 'Fifth Wheel Freight Communication Audit & Plan',
+        pdfUrl: 'pdfs/fwf-communication-plan.pdf#view=FitH'
+      },
+      boileau: {
+        eyebrow: 'Summer 2026 Agency Cohort • Boileau & Co. Portfolio',
+        title: 'Boileau & Co. Internship Graphics, Toolkits & Campaign Samples',
+        pdfUrl: 'pdfs/boileau-internship-portfolio.pdf#view=FitH'
+      },
+      art209: {
+        eyebrow: 'Independent Visual Exploration • Design Portfolio Preview',
+        title: 'Graphic Design & Creative Direction Portfolio',
+        pdfUrl: 'pdfs/art209-portfolio.pdf#view=FitH'
+      },
+      perspectives: {
+        eyebrow: 'Selected Industry Commentary • Zackery Vi Walters',
+        title: 'Strategic Perspectives: Brand Transparency, Founder Alignment & Cultural Disruption',
+        pdfUrl: 'pdfs/strategic-perspectives.pdf#view=FitH'
+      },
+      resume: {
+        eyebrow: 'One-Page Post-Graduation Resume • Zackery Vi Walters',
+        title: 'Zackery Vi Walters — Resume (PDF)',
+        pdfUrl: 'pdfs/zackery-vi-walters-resume.pdf#view=FitH'
+      }
+    };
+
+    let isLetterModalMaximized = false;
+
+    function applyLetterModalSize() {
+      const dialog = document.getElementById('letter-modal-dialog');
+      const btn = document.getElementById('modal-maximize-btn');
+      if (!dialog || !btn) return;
+
+      if (isLetterModalMaximized) {
+        dialog.className = 'bg-sand text-espresso rounded-2xl max-w-6xl w-full h-[94vh] flex flex-col border border-celestial shadow-2xl overflow-hidden transition-all duration-300';
+        btn.innerHTML = 'Minimize Window &#8601;';
+      } else {
+        dialog.className = 'bg-sand text-espresso rounded-3xl max-w-4xl w-full h-[84vh] flex flex-col border border-celestial shadow-2xl overflow-hidden transition-all duration-300';
+        btn.innerHTML = 'Expand Full Screen &#8599;';
+      }
+    }
+
+    function toggleLetterModalSize() {
+      isLetterModalMaximized = !isLetterModalMaximized;
+      applyLetterModalSize();
+    }
+
+    function openLetterModal(key) {
+      const data = letterDetails[key];
+      if (!data) return;
+      isLetterModalMaximized = false;
+      applyLetterModalSize();
+      document.getElementById('letter-modal-eyebrow').textContent = data.eyebrow;
+      document.getElementById('letter-modal-title').textContent = data.title;
+      const newTabLink = document.getElementById('modal-newtab-link');
+      if (data.pdfUrl) {
+        if (newTabLink) {
+          newTabLink.href = data.pdfUrl.split('#')[0];
+          newTabLink.classList.remove('hidden');
+        }
+        document.getElementById('letter-modal-body').innerHTML = `
+          <iframe src="${data.pdfUrl}" title="${data.title}" class="w-full flex-1 min-h-[64vh] rounded-xl border border-espresso/15 bg-white"></iframe>
+        `;
+      } else {
+        if (newTabLink) newTabLink.classList.add('hidden');
+        document.getElementById('letter-modal-body').innerHTML = data.paragraphs.map(p => `<p>${p}</p>`).join('');
+      }
+      document.getElementById('letter-modal').classList.remove('hidden');
+    }
+
+    function closeLetterModal() {
+      document.getElementById('letter-modal').classList.add('hidden');
+    }
+
+    // 4. PRINTABLE RESUME MODAL LOGIC
+    function openResumeModal(triggerPrint = false) {
+      document.getElementById('resume-modal').classList.remove('hidden');
+      if (triggerPrint) {
+        setTimeout(() => window.print(), 250);
+      }
+    }
+
+    function closeResumeModal() {
+      document.getElementById('resume-modal').classList.add('hidden');
+    }
+
+    // 5. COPY EMAIL CLIPBOARD HELPER (Uses execCommand for broad iFrame compatibility)
+    function copyEmailAddress() {
+      const tempInput = document.createElement('input');
+      tempInput.value = 'zackeryvwalters@gmail.com';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const toast = document.getElementById('toast-banner');
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3200);
+    }
+
+    // Close modals on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeLetterModal();
+        closeResumeModal();
+      }
+    });
+
+    // 6. AUTOPLAY MUTED YOUTUBE VIDEO WHEN SCROLLED INTO VIEW
+    let brandAmbassadorPlayer = null;
+    let isVideoInView = false;
+
+    function initBrandAmbassadorVideoObserver() {
+      const iframeEl = document.getElementById('brand-ambassador-yt');
+      if (!iframeEl) return;
+
+      // Load YouTube IFrame Player API
+      if (!window.YT || !window.YT.Player) {
+        const tag = document.createElement('script');
+        tag.src = 'https://www.youtube.com/iframe_api';
+        document.head.appendChild(tag);
+      }
+
+      window.onYouTubeIframeAPIReady = function () {
+        brandAmbassadorPlayer = new YT.Player('brand-ambassador-yt', {
+          events: {
+            onReady: function (event) {
+              event.target.mute();
+              if (isVideoInView) {
+                event.target.playVideo();
+              }
+            }
+          }
+        });
+      };
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            isVideoInView = entry.isIntersecting;
+            if (!brandAmbassadorPlayer || typeof brandAmbassadorPlayer.playVideo !== 'function') return;
+
+            if (entry.isIntersecting) {
+              brandAmbassadorPlayer.mute();
+              brandAmbassadorPlayer.playVideo();
+            } else {
+              brandAmbassadorPlayer.pauseVideo();
+            }
+          });
+        },
+        { threshold: 0.45 }
+      );
+
+      observer.observe(iframeEl);
+    }
+
+    // Initialize on Window Load
+    window.onload = function () {
+      renderHeroCarousel();
+      resetHeroTimer();
+      renderArtifacts('all');
+      initBrandAmbassadorVideoObserver();
+    };
+  </script>
+
+</body></html>
